@@ -18,7 +18,7 @@ This is the first paper in a planned series. See the [series index](series/motiv
 
 | Paper | Status | Links |
 | --- | --- | --- |
-| *A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds* | AI-generated preprint · v1 · November 29, 2026 | [Repository](https://github.com/timfeng-research/ckm-crepant-resolution) · [PDF](https://github.com/timfeng-research/ckm-crepant-resolution/blob/main/ckm-correspondence.pdf) · [Release](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1) |
+| *A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds* | AI-generated preprint · v2 · November 29, 2026 | [Repository](https://github.com/timfeng-research/ckm-crepant-resolution) · [PDF](https://github.com/timfeng-research/ckm-crepant-resolution/blob/main/ckm-correspondence.pdf) · [Release](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v2) |
 
 ## Scope and versions
 
