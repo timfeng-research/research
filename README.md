@@ -14,6 +14,12 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 This is the first paper in a planned series. See the [series index](series/motivic-homotopy.md).
 
+### Enumerative geometry
+
+| Paper | Status | Links |
+| --- | --- | --- |
+| *A proof of the Cao–Kool–Monavari crepant resolution conjecture for Calabi–Yau fourfolds* | AI-generated preprint · v1 · November 29, 2026 | [Repository](https://github.com/timfeng-research/ckm-crepant-resolution) · [PDF](https://github.com/timfeng-research/ckm-crepant-resolution/blob/main/ckm-correspondence.pdf) · [Release](https://github.com/timfeng-research/ckm-crepant-resolution/releases/tag/v1) |
+
 ## Scope and versions
 
 Future papers in other areas, including quantum physics, will be added under their own subject headings as they become available. Related papers will be linked through series indexes.
