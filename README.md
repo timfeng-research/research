@@ -6,6 +6,12 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 ## Mathematics
 
+### Algebraic K-theory
+
+| Paper | Status | Links |
+| --- | --- | --- |
+| *The image of the Suslin–Hurewicz homomorphism* (with Haoran Yin) | Preprint · v1 · December 2, 2026 | [Repository](https://github.com/timfeng-research/suslin-hurewicz) · [PDF](https://github.com/timfeng-research/suslin-hurewicz/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/suslin-hurewicz/releases/tag/v1) |
+
 ### Equivariant motivic homotopy theory
 
 | Paper | Status | Links |
