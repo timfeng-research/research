@@ -16,7 +16,7 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 | Paper | Status | Links |
 | --- | --- | --- |
-| *The image of the Suslin–Hurewicz homomorphism* (with Haoran Yin) | Preprint · v1 · December 2, 2026 | [Repository](https://github.com/timfeng-research/suslin-hurewicz) · [PDF](https://github.com/timfeng-research/suslin-hurewicz/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/suslin-hurewicz/releases/tag/v1) |
+| *The image of the Suslin–Hurewicz homomorphism* (with Wei Yang and Haoran Yin) | Preprint · v2 · December 4, 2026 | [Repository](https://github.com/timfeng-research/suslin-hurewicz) · [PDF](https://github.com/timfeng-research/suslin-hurewicz/releases/download/v2/paper-v2.pdf) · [Release](https://github.com/timfeng-research/suslin-hurewicz/releases/tag/v2) |
 
 ### Equivariant motivic homotopy theory
 
