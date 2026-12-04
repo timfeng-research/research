@@ -10,7 +10,7 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 | Paper | Status | Links |
 | --- | --- | --- |
-| *Morel’s strong Euler characteristic conjecture for split reductive groups* (with Haoran Yin) | Preprint · v1 · December 4, 2026 | [Repository](https://github.com/timfeng-research/morel-strong-euler) · [PDF](https://www.timfeng.com/research/morel-strong-euler/paper-v1.pdf) · [Release](https://github.com/timfeng-research/morel-strong-euler/releases/tag/v1) |
+| [*Morel’s strong Euler characteristic conjecture for split reductive groups*](https://www.timfeng.com/research/morel-strong-euler) (with Haoran Yin) | Preprint · v1 · December 4, 2026 | [Repository](https://github.com/timfeng-research/morel-strong-euler) · [PDF](https://www.timfeng.com/research/morel-strong-euler/paper-v1.pdf) · [Release](https://github.com/timfeng-research/morel-strong-euler/releases/tag/v1) |
 
 ### Algebraic K-theory
 
