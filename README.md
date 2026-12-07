@@ -8,9 +8,12 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 ### Motivic homotopy theory
 
+**Together, these two papers prove the integral absolute purity conjecture for the motivic sphere under strict log resolution. For every closed immersion of regular Noetherian schemes, the canonical purity map for the integral sphere is an equivalence.** See [the reduction in Proposition 9.3](https://www.timfeng.com/research/motivic-absolute-purity/paper-v1.pdf#page=13) and [the conclusion in Corollary 6.4](https://www.timfeng.com/research/motivic-moore-specialization/paper-v1.pdf#page=9).
+
 | Paper | Status | Links |
 | --- | --- | --- |
 | [*Integral motivic cohomology and the absolute purity conjecture for the sphere*](https://www.timfeng.com/research/motivic-absolute-purity) (with Haoran Yin) | Working draft · v1 · December 7, 2026 | [Repository](https://github.com/timfeng-research/motivic-absolute-purity) · [PDF](https://github.com/timfeng-research/motivic-absolute-purity/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/motivic-absolute-purity/releases/tag/v1) |
+| [*Specialization of the mod-2 motivic Moore spectrum in mixed characteristic (0,2) and absolute purity*](https://www.timfeng.com/research/motivic-moore-specialization) (with Haoran Yin) | Working draft · v1 · December 7, 2026 | [Repository](https://github.com/timfeng-research/motivic-moore-specialization) · [PDF](https://github.com/timfeng-research/motivic-moore-specialization/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/motivic-moore-specialization/releases/tag/v1) |
 | [*Morel’s strong Euler characteristic conjecture for split reductive groups*](https://www.timfeng.com/research/morel-strong-euler) (with Haoran Yin) | Preprint · v1 · December 4, 2026 | [Repository](https://github.com/timfeng-research/morel-strong-euler) · [PDF](https://www.timfeng.com/research/morel-strong-euler/paper-v1.pdf) · [Release](https://github.com/timfeng-research/morel-strong-euler/releases/tag/v1) |
 
 ### Algebraic K-theory
