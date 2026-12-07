@@ -10,6 +10,7 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 | Paper | Status | Links |
 | --- | --- | --- |
+| [*Integral motivic cohomology and the absolute purity conjecture for the sphere*](https://www.timfeng.com/research/motivic-absolute-purity) (with Haoran Yin) | Working draft · v1 · December 7, 2026 | [Repository](https://github.com/timfeng-research/motivic-absolute-purity) · [PDF](https://github.com/timfeng-research/motivic-absolute-purity/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/motivic-absolute-purity/releases/tag/v1) |
 | [*Morel’s strong Euler characteristic conjecture for split reductive groups*](https://www.timfeng.com/research/morel-strong-euler) (with Haoran Yin) | Preprint · v1 · December 4, 2026 | [Repository](https://github.com/timfeng-research/morel-strong-euler) · [PDF](https://www.timfeng.com/research/morel-strong-euler/paper-v1.pdf) · [Release](https://github.com/timfeng-research/morel-strong-euler/releases/tag/v1) |
 
 ### Algebraic K-theory
