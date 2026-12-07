@@ -8,6 +8,8 @@ Contact: [research@timfeng.com](mailto:research@timfeng.com)
 
 ### Motivic homotopy theory
 
+[Absolute purity for the motivic sphere — history, resolution hypothesis and both papers](https://www.timfeng.com/research/absolute-purity-motivic-sphere)
+
 **Together, these two papers prove the integral absolute purity conjecture for the motivic sphere under strict log resolution. For every closed immersion of regular Noetherian schemes, the canonical purity map for the integral sphere is an equivalence.** See [the reduction in Proposition 9.3](https://www.timfeng.com/research/motivic-absolute-purity/paper-v1.pdf#page=13) and [the conclusion in Corollary 6.4](https://www.timfeng.com/research/motivic-moore-specialization/paper-v1.pdf#page=9).
 
 | Paper | Status | Links |
