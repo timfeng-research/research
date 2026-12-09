@@ -4,29 +4,13 @@ I am an independent researcher working on motivic homotopy theory, algebraic K-t
 
 ## Motivic homotopy theory
 
-### Integral absolute purity for the motivic sphere
+### [Absolute purity for integral motivic cohomology and the motivic sphere](https://www.timfeng.com/research/motivic-absolute-purity)
 
-**In two working drafts, Mengzhudong Feng and Haoran Yin prove integral absolute purity for the motivic sphere assuming strict log resolution.** For every closed immersion of regular Noetherian schemes, the canonical purity map for the sphere is an equivalence. [GitHub guide to both papers](series/absolute-purity.md) · [History of the conjecture and the resolution hypothesis](https://www.timfeng.com/research/absolute-purity-motivic-sphere)
+Mengzhudong Feng and Haoran Yin · Working draft · v2 · December 9, 2026
 
-The authors state the assumption in [Hypothesis 1.1, strict log resolution](https://www.timfeng.com/research/motivic-absolute-purity#hypothesis-1-1), give the reduction in [Proposition 9.3, reduction at 2](https://www.timfeng.com/research/motivic-absolute-purity#proposition-9-3), verify its criterion in [Theorem 6.3, η-completeness](https://www.timfeng.com/research/motivic-moore-specialization#theorem-6-3), and conclude in [Corollary 6.4, integral purity](https://www.timfeng.com/research/motivic-moore-specialization#corollary-6-4).
+Assuming strict log resolution, Mengzhudong Feng and Haoran Yin prove absolute purity for integral motivic cohomology and for the integral motivic sphere along every closed immersion of regular Noetherian schemes. Section 6 proves the vanishing of the η-completion fiber of the mod-2 Moore spectrum and applies it to the remaining mixed-characteristic case. This manuscript supersedes the two December 7 drafts. The authors acknowledge OpenAI Codex assistance with the arguments, writing and typesetting.
 
-#### Paper I · [Integral motivic cohomology and the absolute purity conjecture for the sphere](https://www.timfeng.com/research/motivic-absolute-purity)
-
-Mengzhudong Feng and Haoran Yin · Working draft · v1 · December 7, 2026
-
-Assuming strict log resolution, Feng and Yin prove absolute purity for integral motivic cohomology along every closed immersion of regular Noetherian schemes. For the motivic sphere they obtain integral purity outside mixed characteristic (0, 2) and purity after inverting 2 everywhere. Proposition 9.3 identifies the remaining case with η-completeness of the mod-2 Moore spectrum on certain regular models.
-
-The authors acknowledge OpenAI Codex assistance with the arguments, writing and typesetting.
-
-[Repository](https://github.com/timfeng-research/motivic-absolute-purity) · [PDF](https://github.com/timfeng-research/motivic-absolute-purity/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/motivic-absolute-purity/releases/tag/v1)
-
-#### Paper II · [Specialization of the mod-2 motivic Moore spectrum in mixed characteristic (0,2) and absolute purity](https://www.timfeng.com/research/motivic-moore-specialization)
-
-Mengzhudong Feng and Haoran Yin · Working draft · v1 · December 7, 2026
-
-Feng and Yin bound the specialization of the mod-2 motivic Moore spectrum over rank-one mixed-characteristic (0, 2) valuation rings whose fraction fields have finite 2-cohomological dimension. With characteristic-2 resolution, they deduce η-completeness on every separated finite-type scheme over the integers localized at 2. Applied to Paper I, this proves integral sphere purity under strict log resolution.
-
-[Repository](https://github.com/timfeng-research/motivic-moore-specialization) · [PDF](https://github.com/timfeng-research/motivic-moore-specialization/releases/download/v1/paper-v1.pdf) · [Release](https://github.com/timfeng-research/motivic-moore-specialization/releases/tag/v1)
+[Repository](https://github.com/timfeng-research/motivic-absolute-purity) · [PDF](https://www.timfeng.com/research/motivic-absolute-purity/paper-v2.pdf) · [Version 2 release](https://github.com/timfeng-research/motivic-absolute-purity/releases/tag/v2) · [Reading guide](series/absolute-purity.md)
 
 ### [Morel’s strong Euler characteristic conjecture for split reductive groups](https://www.timfeng.com/research/morel-strong-euler)
 
