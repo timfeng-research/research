@@ -4,6 +4,14 @@ I am an independent researcher working on motivic homotopy theory, algebraic K-t
 
 ## Motivic homotopy theory
 
+### [Applications of Integral Motivic Absolute Purity: Constructibility, Duality, and Algebraic Cobordism](https://www.timfeng.com/research/motivic-purity-applications)
+
+Mengzhudong Feng and Haoran Yin · Preprint · v1 · December 12, 2026
+
+Using strict log resolution and the resulting integral purity theorems, Feng and Yin establish constructibility and Grothendieck–Verdier biduality, lift Quillen localization to the slice filtration, and relate the Lazard coefficient formula in algebraic cobordism to the vanishing of positive-codimension Chow groups. The authors acknowledge assistance from OpenAI Codex and Google Antigravity with the arguments, text and typesetting.
+
+[Repository](https://github.com/timfeng-research/motivic-purity-applications) · [PDF](https://www.timfeng.com/research/motivic-purity-applications/paper-v1.pdf) · [Version 1 release](https://github.com/timfeng-research/motivic-purity-applications/releases/tag/v1)
+
 ### [Absolute purity for integral motivic cohomology and the motivic sphere](https://www.timfeng.com/research/motivic-absolute-purity)
 
 Mengzhudong Feng and Haoran Yin · Working draft · v2 · December 9, 2026
