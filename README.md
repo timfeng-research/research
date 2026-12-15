@@ -42,11 +42,11 @@ Feng, Yang and Yin determine which Milnor K-theory classes come from Quillen K-t
 
 ### [An equivariant motivic Hopkins–Morel theorem](https://www.timfeng.com/research/equivariant-motivic-hopkins-morel)
 
-Mengzhudong Feng and Haoran Yin · Preprint · v1 · December 16, 2026
+Mengzhudong Feng and Haoran Yin · Preprint · v2 · December 16, 2026
 
 For a finite constant group of order invertible on the base, Feng and Yin recover integral Borel motivic cohomology from genuine equivariant algebraic cobordism by choosing one lift of a Lazard generator in each positive weight. OpenAI Codex assisted with revising the exposition, developing details of the arguments, checking references, and typesetting the manuscript.
 
-[Repository](https://github.com/timfeng-research/equivariant-motivic-hopkins-morel) · [PDF](https://www.timfeng.com/research/equivariant-motivic-hopkins-morel/paper-v1.pdf) · [Version 1 release](https://github.com/timfeng-research/equivariant-motivic-hopkins-morel/releases/tag/v1)
+[Repository](https://github.com/timfeng-research/equivariant-motivic-hopkins-morel) · [PDF](https://www.timfeng.com/research/equivariant-motivic-hopkins-morel/paper-v2.pdf) · [LaTeX source](https://github.com/timfeng-research/equivariant-motivic-hopkins-morel/releases/download/v2/source-v2.zip) · [Version 2 release](https://github.com/timfeng-research/equivariant-motivic-hopkins-morel/releases/tag/v2)
 
 ### [Motivic Adams isomorphism and tom Dieck splitting in characteristic zero](https://www.timfeng.com/research/motivic-adams-tom-dieck)
 
